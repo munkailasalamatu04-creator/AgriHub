@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>London — Agri Design Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="london.css">
+</head>
+<body>
+    <div class="main">
+        <header class="header">
+            <a href="#" class="logo">
+                <img src="Images/logo.png" alt="London Studio logo">
+                <span>AgriLondon</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+                <span class="menu-toggle-bar"></span>
+                <span class="menu-toggle-bar"></span>
+                <span class="menu-toggle-bar"></span>
+            </button>
+
+            <div class="nav-overlay" aria-hidden="true"></div>
+
+            <nav class="nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="cta-btn nav-cta" type="button">Grow with us</button>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-badge">Agriculture-inspired design</span>
+                <h1>Fresh branding for farms, food, and fields.</h1>
+                <p>We blend natural textures, warm greens, and vibrant image storytelling to create digital experiences that feel rooted, modern, and alive.</p>
+                <div class="hero-actions">
+                    <button class="cta-btn" type="button">Book a consultation</button>
+                    <a href="#gallery" class="hero-link">Explore the farm gallery →</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong>18+</strong>
+                        <span>Yearly harvest stories</span>
+                    </div>
+                    <div>
+                        <strong>50+</strong>
+                        <span>Farm brands launched</span>
+                    </div>
+                    <div>
+                        <strong>24/7</strong>
+                        <span>Support for partners</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-image-grid">
+                    <img src="Images/Image_2.jpeg" alt="Field landscape" class="hero-main-img">
+                    <img src="Images/Image_4.jpeg" alt="Crops and sunlight" class="hero-side-img side-top">
+                    <img src="Images/Image_7.jpeg" alt="Agricultural field work" class="hero-side-img side-bottom">
+                </div>
+            </div>
+        </section>
+
+        <section class="info-grid" id="about">
+            <article class="info-card">
+                <span class="info-tag">Our mission</span>
+                <h2>Design that feels grown, not made.</h2>
+                <p>We create farm-first branding, websites, and campaigns anchored in heritage, sustainability, and market-ready creativity.</p>
+            </article>
+            <article class="info-card">
+                <span class="info-tag">What we do</span>
+                <h2>Digital presence for agriculture.</h2>
+                <p>From seasonal visuals to product storytelling, our work helps growers, cooperatives, and rural businesses connect with customers naturally.</p>
+            </article>
+            <article class="info-card">
+                <span class="info-tag">Why it works</span>
+                <h2>Modern polish with organic warmth.</h2>
+                <p>We merge soft textures, clear layout, and rich imagery to make farming brands feel premium, authentic, and easy to explore.</p>
+            </article>
+        </section>
+
+        <section class="gallery-section" id="gallery">
+            <div class="section-header">
+                <span class="section-label">Gallery</span>
+                <h2>Harvest visuals that tell the story.</h2>
+            </div>
+            <div class="gallery-grid">
+                <article class="gallery-card">
+                    <img src="Images/Image_1.jpeg" alt="Green field at sunrise">
+                    <div>
+                        <h3>Morning harvest</h3>
+                        <p>Fresh visuals capturing early light and community work.</p>
+                    </div>
+                </article>
+                <article class="gallery-card">
+                    <img src="Images/Image_1a.jpeg" alt="Plant rows and agricultural design">
+                    <div>
+                        <h3>Pattern in the field</h3>
+                        <p>Clean, textural layouts inspired by land and growth.</p>
+                    </div>
+                </article>
+                <article class="gallery-card">
+                    <img src="Images/Image_5.jpeg" alt="Nature and agriculture brand imagery">
+                    <div>
+                        <h3>Field focus</h3>
+                        <p>Strong storytelling with warm, natural palettes.</p>
+                    </div>
+                </article>
+                <article class="gallery-card">
+                    <img src="Images/Image_8.jpeg" alt="Green landscape image">
+                    <div>
+                        <h3>Lowland calm</h3>
+                        <p>A calm visual approach to sustainable agriculture brands.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="cta-panel" id="contact">
+            <div>
+                <span class="section-label">Ready to grow?</span>
+                <h2>Let's build your brand from the ground up.</h2>
+            </div>
+            <button class="cta-btn" type="button">Start your project</button>
+        </section>
+    </div>
+
+    <script>
+        (function () {
+            var header = document.querySelector('.header');
+            var toggle = document.querySelector('.menu-toggle');
+            var overlay = document.querySelector('.nav-overlay');
+            var nav = document.getElementById('main-nav');
+            var navLinks = nav.querySelectorAll('a');
+
+            function openMenu() {
+                header.classList.add('menu-open');
+                toggle.setAttribute('aria-expanded', 'true');
+                toggle.setAttribute('aria-label', 'Close menu');
+                overlay.setAttribute('aria-hidden', 'false');
+                document.body.classList.add('nav-open');
+            }
+
+            function closeMenu() {
+                header.classList.remove('menu-open');
+                toggle.setAttribute('aria-expanded', 'false');
+                toggle.setAttribute('aria-label', 'Open menu');
+                overlay.setAttribute('aria-hidden', 'true');
+                document.body.classList.remove('nav-open');
+            }
+
+            function toggleMenu() {
+                if (header.classList.contains('menu-open')) {
+                    closeMenu();
+                } else {
+                    openMenu();
+                }
+            }
+
+            toggle.addEventListener('click', toggleMenu);
+            overlay.addEventListener('click', closeMenu);
+            navLinks.forEach(function (link) {
+                link.addEventListener('click', closeMenu);
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && header.classList.contains('menu-open')) {
+                    closeMenu();
+                    toggle.focus();
+                }
+            });
+
+            window.addEventListener('resize', function () {
+                if (window.innerWidth > 992 && header.classList.contains('menu-open')) {
+                    closeMenu();
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
